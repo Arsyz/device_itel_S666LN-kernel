@@ -51,6 +51,7 @@ leds-mtk.ko
 leds_mtk_disp.ko
 libarc4.ko
 mac80211.ko
+mcDrvModule.ko
 mediatek_cpufreq_hw.ko
 mediatek_drm.ko
 meta.ko
