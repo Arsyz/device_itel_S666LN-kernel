@@ -1,5 +1,5 @@
-VERSION = 6
-PATCHLEVEL = 18
+VERSION = 7
+PATCHLEVEL = 3
 SUBLEVEL = 0
 
 headers_install:
